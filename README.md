@@ -1,7 +1,7 @@
 ## 4rever rebl 🏎️
 
 <p align="center">
-    Intern - Center for Television Technology and Fine Arts, Vietnam Television
+    ⛵⛵⛵
 </p>
 
 <p align="center">
